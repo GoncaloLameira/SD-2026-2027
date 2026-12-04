@@ -1,0 +1,6 @@
+# Configuração local do VS Code (caminhos do Java desta máquina)
+.vscode/settings.json
+
+# Segredos e dados de execução (também nos .gitignore de cada projeto)
+.env
+**/target/

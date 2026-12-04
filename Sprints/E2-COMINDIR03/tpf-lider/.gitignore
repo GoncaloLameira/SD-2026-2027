@@ -1,0 +1,8 @@
+.env
+catalogo.txt
+eventos-*.txt
+master.key
+registos.log
+replicas.txt
+selados/
+target/
