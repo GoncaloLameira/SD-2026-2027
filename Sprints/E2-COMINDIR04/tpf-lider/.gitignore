@@ -1,0 +1,11 @@
+.env
+catalogo.txt
+eventos-*.txt
+master.key
+registos.log
+replicas.txt
+selados/
+target/
+desafios.txt
+manifesto-versao.txt
+registos.log.antes-recuperacao

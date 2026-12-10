@@ -1,0 +1,10 @@
+# Configuração local do VS Code (caminhos do Java desta máquina)
+.vscode/settings.json
+
+# Segredos e dados de execução (também nos .gitignore de cada projeto)
+.env
+**/target/
+
+# Configuração local do IntelliJ (JDK e caminhos desta máquina)
+.idea/
+**/.idea/
