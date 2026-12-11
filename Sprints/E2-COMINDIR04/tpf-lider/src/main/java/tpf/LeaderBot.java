@@ -87,7 +87,7 @@ public class LeaderBot {
         System.out.println(
                 "Comandos registados no servidor: " + guild.getName()
         );
-
+        jda.updateCommands().queue();
         System.out.println("LeaderBot ligado ao Discord. Hub no porto " + Wire.PORTO + ".");
     }
 }
